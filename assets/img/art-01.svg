@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="g0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4e9dc"/><stop offset="1" stop-color="#ffb199"/></linearGradient><linearGradient id="h0" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#ff5a36"/><stop offset="1" stop-color="#ffb199"/></linearGradient></defs>
+<rect width="1200" height="900" fill="url(#g0)"/>
+<circle cx="523" cy="759" r="181" fill="#ff5a36" opacity="0.87"/>
+<circle cx="510" cy="664" r="103" fill="#ffb199" opacity="0.51"/>
+<circle cx="960" cy="889" r="153" fill="#f4e9dc" opacity="0.72"/>
+<circle cx="1175" cy="255" r="93" fill="#ffb199" opacity="0.65"/>
+<circle cx="372" cy="888" r="286" fill="#f4e9dc" opacity="0.53"/>
+<circle cx="147" cy="142" r="248" fill="#f4e9dc" opacity="0.51"/>
+<circle cx="3" cy="892" r="91" fill="#ffb199" opacity="0.84"/>
+<g transform="translate(204,205)"><rect width="420" height="270" rx="26" fill="#fff" opacity=".94"/><rect x="28" y="28" width="150" height="16" rx="8" fill="#1c1a17" opacity=".85"/><rect x="28" y="60" width="250" height="10" rx="5" fill="#1c1a17" opacity=".25"/><rect x="28" y="84" width="200" height="10" rx="5" fill="#1c1a17" opacity=".25"/><rect x="28" y="130" width="110" height="110" rx="18" fill="#ff5a36"/><rect x="154" y="130" width="110" height="110" rx="18" fill="#ffb199"/><rect x="280" y="130" width="110" height="110" rx="18" fill="#1c1a17" opacity=".9"/></g>
+</svg>
